@@ -1,0 +1,594 @@
+Video ID: qhxbngpPXYQ
+URL: https://www.youtube.com/watch?v=qhxbngpPXYQ
+Language: en
+Auto-generated: True
+
+---
+
+[00:00] Google just launched the March 2026 spam
+[00:03] update. And today I'm going to be
+[00:04] showing you what actions you need to
+[00:06] take. So the first action you need to
+[00:08] take is actually nothing. Okay? So that
+[00:11] is the very first thing. Whenever there
+[00:12] is any core update, whenever there's a
+[00:14] spam update, any update from Google,
+[00:17] just take a breather. Don't act on
+[00:19] anything. You have to let the dust
+[00:20] settle. Sometimes these updates can take
+[00:23] a few days. Sometimes they can take a
+[00:24] few weeks. A lot of the time you'll
+[00:26] start to see some action from these
+[00:28] updates even before it's announced. So
+[00:30] what you want to do is just let the dust
+[00:32] settle. Once it's settled, then we can
+[00:34] start to target maybe the specific items
+[00:36] that maybe could have caused maybe a
+[00:38] decrease in traffic, decrease in
+[00:40] rankings, whatever it may be. So first
+[00:42] things first is you can see this
+[00:44] directly on Google's documentation.
+[00:46] They'll actually show you exactly what
+[00:48] these updates do. Okay? They're pretty
+[00:50] vague for the most part. That's why I'm
+[00:52] going to show you. We're going to dig
+[00:53] into some of the like key things that I
+[00:55] commonly see that affect websites in a
+[00:57] negative way. So, we're going to dig
+[00:59] into that. So, the first one here is
+[01:01] this very specific passage is important
+[01:03] to understand. So, sites that see a
+[01:05] change after a spam update should review
+[01:07] our spam policies, which I'm going to be
+[01:08] showing you. Very specific spam
+[01:10] policies. We'll be talking about here.
+[01:12] Sites that violate our policies may rank
+[01:14] lower in results or not appear in
+[01:16] results at all. Okay? Based on what I've
+[01:19] seen auditing hundreds of penalized
+[01:22] websites over the last decade of doing
+[01:23] this, if you completely disappear from
+[01:26] the search results, that's a that's
+[01:28] usually a manual action. Very rarely is
+[01:30] an algorithmic change going to
+[01:32] completely wipe you out and completely
+[01:34] de-index you from the SERs. You got to
+[01:36] be doing something pretty radical for
+[01:38] that to h to happen. And usually it's
+[01:40] going to be a manual action that you'll
+[01:42] see inside of Google Search Console.
+[01:43] Usually with most algorithm updates,
+[01:45] you're going to see a huge dip in
+[01:47] rankings and also organic search
+[01:49] traffic. So that's much more likely in
+[01:51] this particular scenario. So then they
+[01:53] say making changes may help a site
+[01:55] improve if our automated systems learn
+[01:58] over a period of months that the site
+[02:00] complies with our spam policies. So
+[02:03] let's talk about the specific. So when
+[02:05] you go into the spam policies, it's very
+[02:07] long. There's lots of different
+[02:08] sections, okay? But I want to get you
+[02:10] focused on a few sections because
+[02:11] honestly most of the stuff that's in the
+[02:14] spam policy section is really for the
+[02:16] real nasty stuff. Guys that are
+[02:18] intentionally doing black hat SEO like
+[02:20] they're just pushing the limits and
+[02:22] pushing these algorithms like to the
+[02:24] fullest extent. Most regular websites,
+[02:26] regular business are not going to this
+[02:28] level. So you don't really need to be
+[02:29] concerned about that. But there are some
+[02:30] ones where you may be playing a
+[02:33] dangerous game and you don't realize it.
+[02:35] Okay. So the first one is doorway abuse.
+[02:37] And this one is really common on the
+[02:39] local level. You'll see this all the
+[02:41] time where basically a local business
+[02:43] creates a whole group of pages that are
+[02:46] specifically targeting a one core
+[02:49] service and one city and then basically
+[02:52] replicating that across many different
+[02:53] cities without actually making the
+[02:55] content unique. So basically just
+[02:57] swapping out the city and then just
+[02:59] building out tons of these pages. So
+[03:01] here's an example what this might look
+[03:02] like. Right? You've got car accident
+[03:04] lawyer in Chesterfield, Missouri. Then
+[03:05] it's you just swap out in Bowwin. Then
+[03:07] you swap in Clayton. And that's
+[03:09] basically what a doorway page is. Like
+[03:10] they're basically just designed purely
+[03:12] to rank in Google, which there's a right
+[03:15] way to do this and a wrong way to do
+[03:17] this. This is not the right way. Okay?
+[03:18] You don't want to just basically create
+[03:20] a bunch of duplicate content, just swap
+[03:22] out the city. That's not a good idea,
+[03:23] especially in this day and age where you
+[03:26] can use AI. There's no good reason to be
+[03:28] this lazy. AI can immediately make the
+[03:31] content unique because whenever you
+[03:33] create content with AI, it's
+[03:35] non-deterministic. So it's very rare
+[03:37] that if you were to run the same exact
+[03:39] query, so car accident lawyer in
+[03:40] Chesterfield, Missouri versus car
+[03:42] accident lawyer in Ballwin, and you had
+[03:44] two different AIs write content for
+[03:46] those particular keywords or phrases,
+[03:49] it's going to give you different content
+[03:50] every time. Yes, it will be similar.
+[03:52] Yes, it will talk about similar topics
+[03:54] and different and similar entities, but
+[03:56] the actual structure of the content is
+[03:58] going to be different. But I would
+[03:59] actually recommend a better strategy. So
+[04:02] my strategy these days is first of all
+[04:04] focus on wherever your core location is.
+[04:07] So if Chesterfield is where you serve
+[04:09] and that's where your physical location
+[04:10] is the site should be structured around
+[04:12] Chesterfield. That means all the core
+[04:14] service pages that appear in the
+[04:16] navigation should be for Chesterfield.
+[04:18] Okay? Because that is your core
+[04:20] location. Yes, it is attractive to want
+[04:22] to go after the big metro which in this
+[04:24] case would be St. Louis city. But I see
+[04:26] this time and time again where you have
+[04:28] a lawyer or a local business that has a
+[04:31] physical location in a city that's
+[04:32] outside of the metro, but they try to
+[04:35] win in the metro. It's very hard to do
+[04:37] that, especially in the local pack. You
+[04:39] basically have no chance in a local
+[04:40] pack. You've got a little bit of a
+[04:41] better chance in traditional organic,
+[04:44] but in the local pack, it's game over if
+[04:46] you don't have an address in the metro.
+[04:47] Like, it's you're just not going to win.
+[04:49] So, a better strategy is win where you
+[04:52] already have leverage. Don't expand to
+[04:55] additional cities when you haven't even
+[04:56] dominated the one city where you
+[04:58] actually have an address. So start
+[05:00] there. Dominate your core location
+[05:02] first. Build out all the proper service
+[05:04] pages that would be in this structure.
+[05:06] If you want to expand to adjacent
+[05:09] cities, there's a way to do this that's
+[05:11] not spammy. Now it will depend on the
+[05:13] tolerance of the business that you're
+[05:15] working with. So the way we've reframed
+[05:17] this is instead of just building another
+[05:20] basically doorway page, we'll build a
+[05:22] listical on the blog that'll be like top
+[05:24] 10 best car accident lawyers in Bowwin,
+[05:26] Missouri. Okay? And then we're able to
+[05:28] target that keyword in a natural way
+[05:31] that's not going to cause a bunch of
+[05:33] thin content and kind of this doorway
+[05:35] environment. There's a lot of kind of
+[05:37] discussion on listicles, right? And
+[05:39] whether they're a good idea, whether or
+[05:41] not a bad idea, but the truth is they
+[05:42] work. Okay? they just work and they're
+[05:45] really powerful on the local level. The
+[05:46] only issue is when you're working with
+[05:48] local businesses, they don't like to
+[05:50] talk about their competitors. That's
+[05:52] there's workarounds for this. For
+[05:53] example, you can go and publish that
+[05:54] content on other websites, not your own
+[05:57] blog, that already have authority. Okay?
+[05:59] So, you can do that as well. Okay.
+[06:00] Expired domain abuse. This is one that's
+[06:02] been around forever. I'll even show you
+[06:04] an example of this. I actually started
+[06:06] talking about the merger technique in
+[06:08] 2015. It was heavily expired domains,
+[06:11] right? You would find expired domains
+[06:13] that were relevant and you would 301
+[06:15] redirect them to your website and the
+[06:18] end outcome of that is you get those the
+[06:20] link equity flowing to that site. And
+[06:23] anyone that says that this doesn't work
+[06:25] has never truly done this the right way
+[06:26] because it works and it works incredibly
+[06:28] well. But with one caveat, I don't
+[06:31] recommend using expired domains really
+[06:33] anymore. That's that is definitely the
+[06:35] old school way to do it. I would highly
+[06:37] recommend trying to find an existing
+[06:39] asset that's already alive and then
+[06:42] merging that with your website. So,
+[06:44] there's a lot of different examples of
+[06:45] this. You can find some blog in your
+[06:47] industry that's just gone dormant and is
+[06:49] no longer active and you can send an
+[06:51] acquisition offer. You can find a little
+[06:53] micro tool in your industry that maybe
+[06:56] just been sitting there for a long time,
+[06:57] but it's actually accumulated a bunch of
+[06:58] links and then you can send an
+[07:00] acquisition offer to that. So, there's
+[07:02] lots of different ways to do this, but I
+[07:03] highly recommend just like thinking
+[07:05] about this more as like you're Warren
+[07:07] Buffett and you're trying to acquire a
+[07:09] business. Do your due diligence and make
+[07:12] sure that if you're going to do this,
+[07:13] you're acquiring a relevant asset in
+[07:16] your industry that has a relevant link
+[07:19] profile to what you do. If you do that,
+[07:21] you're going to be in good shape. And if
+[07:23] you want to see an example of this,
+[07:24] I31red redirected got seo.com to
+[07:28] rankability.com. And you'll be able to
+[07:30] see the amount of strength that
+[07:32] Rankability has now because of that
+[07:34] redirect. And like I said, I've done
+[07:37] this technique across multiple
+[07:38] verticals, multiple niches. It has
+[07:40] worked every time because it's really
+[07:42] about being very intentional about the
+[07:46] type of domain that you're going to
+[07:47] actually merge. I would be very careful
+[07:49] though not to do this too much. I would
+[07:51] say use the whole punch card method that
+[07:54] Warren Buffett talks about, which is if
+[07:55] you only had you could only make 10
+[07:57] investments in your entire life. You you
+[07:59] would be very deliberate about those
+[08:01] investments that you would make. It's
+[08:02] the same thing with this. If you could
+[08:04] only pick five domains to ever 301
+[08:07] redirect to your website or a client's
+[08:09] website, you'd be a lot more deliberate
+[08:11] about that process, right? So, do the
+[08:13] due diligence. Okay. Keyword stuffing.
+[08:16] This is this goes on even to this day
+[08:19] all the time.
+[08:20] constant focus on keyword injection,
+[08:23] keyword stuffing, keyword density, all
+[08:26] that stuff does not really work at all
+[08:28] and it is in fact totally a useless
+[08:31] practice at this point because of AI,
+[08:34] LLMs and NLP. So we know that the Google
+[08:39] is starting to use more LLM technology
+[08:42] even in its process of trying to
+[08:44] understand the web. So it means AI is
+[08:46] involved here. And there's one thing you
+[08:48] can say what you want about AI and LLMs,
+[08:51] but one thing it's really good at is
+[08:53] understanding words. That is its number
+[08:56] one most effective skill. That is
+[08:59] unmatched as far as the speed. So, you
+[09:02] do not need to be stuffing the same
+[09:04] keyword multiple times into a piece of
+[09:06] content for the AI to understand what
+[09:07] that's about. And you can even just
+[09:09] practice this. Like I throw some of the
+[09:11] most poorly formatted, misspelled
+[09:14] prompts, horrible grammar into the AI
+[09:18] all the time and it just is able to
+[09:20] figure it all out and know what I'm
+[09:21] talking about. So you don't need to be
+[09:24] just hitting it over the head with the
+[09:26] same stuff. There's a better way to do
+[09:28] this. So what you really want to focus
+[09:30] more on is topic coverage. Okay? So this
+[09:33] example you're looking at here, you can
+[09:35] see there's two kind of key things you
+[09:36] want to think about when it comes, let's
+[09:37] just say keywords that you're using on
+[09:40] one page. Okay, number one is keyword
+[09:43] placement. Okay, this matters a lot. So
+[09:46] putting your primary keyword in the most
+[09:48] important spots. So in this case, you
+[09:50] know, you are but it's not showing URL
+[09:52] here, but URL, title tag, H1, first 100
+[09:57] words, meta description, and early
+[09:59] somewhere in the H2. Just getting that
+[10:01] right can do a lot for you, but it's not
+[10:03] enough to take you to the next level,
+[10:05] especially when you're competing with in
+[10:06] really competitive verticals. That won't
+[10:08] be enough. To go to the next level, you
+[10:11] got to focus on topic coverage. So, what
+[10:13] we've done is we've taken our core seed
+[10:14] keyword, we've put it in the most
+[10:17] prominent places that tend to get a lot
+[10:20] of attention with these algorithms and
+[10:22] in retrieval. And then what we're going
+[10:24] to do is we're going to branch out from
+[10:26] that core seed keyword and we're going
+[10:28] to start to attack other related topics.
+[10:30] Right? So the goal here is not to think
+[10:33] about how many times have I mentioned
+[10:36] this one keyword in the content. Just
+[10:38] totally disconnect from that idea. What
+[10:40] we have found is that even if you just
+[10:41] mention a topic one time in that
+[10:44] content, it will be enough. Just one
+[10:46] time. So naturally, if you write
+[10:48] naturally and you do this the right way,
+[10:50] you're just naturally going to include
+[10:52] these topics probably more than once.
+[10:54] It's just going to happen. But just let
+[10:56] it be natural. The key here is just to
+[10:58] cover the topics. Try to cover the
+[11:00] topics as much as possible. And then
+[11:02] you're going to have a very relevant
+[11:04] page. One of the things that is
+[11:06] absolutely proven to be effective is
+[11:08] building a relevant page. that building
+[11:10] a relevant page is one of the key
+[11:12] pillars of effective SEO and not just
+[11:15] ranking well in traditional search but
+[11:17] ranking as a core retrieval source as
+[11:19] well. So it doesn't matter whether
+[11:20] you're doing AI SEO or traditional SEO,
+[11:23] it is the same. Building relevant pages
+[11:26] is a core fundamental that you have to
+[11:28] do. And this is not just for pages that
+[11:30] you're publishing on your website. This
+[11:32] is also the case for any type of asset
+[11:34] you're building across any platform. For
+[11:36] example, let's say you want to get more
+[11:38] views on YouTube. Building more relevant
+[11:41] videos in your vertical is going to help
+[11:43] you get more visibility on the platform,
+[11:46] right? Same thing on Tik Tok, same thing
+[11:48] on LinkedIn. It's all the same because
+[11:51] these platforms are driven by the
+[11:53] interest graph. When you go on YouTube,
+[11:54] it's trying to show you whatever's most
+[11:56] relevant to you, whatever you care about
+[11:58] the most. And it's using obviously how
+[12:00] you engage with certain types of pieces
+[12:02] of content, but it starts to give you
+[12:04] these different pieces of content that
+[12:07] it knows you're interested in. And how
+[12:09] does it do that initially? If you're a
+[12:11] channel that continually creates content
+[12:13] about the same topic, then you're going
+[12:15] to that's going to give you a lift
+[12:17] compared to another channel that
+[12:19] basically just creates a bunch of random
+[12:21] stuff, right? So, you're training the
+[12:23] algorithm. There's multiple ways to do
+[12:24] this, but the key is like no matter
+[12:26] whether it's your website or YouTube or
+[12:28] LinkedIn or X, you're focused on one
+[12:31] core subject matter expertise 80% of the
+[12:34] time. And for every asset you build, try
+[12:37] to cover the topics to the fullest
+[12:39] extent and those supporting topics.
+[12:42] Okay, next one here is with link spam.
+[12:44] Okay, so we covered some of the other
+[12:46] bigger elements more on the content
+[12:47] side, but link spam is probably the
+[12:50] biggest one. And if you go into Google
+[12:53] spam policies, you're going to see that
+[12:55] the link spam section is the longest
+[12:56] section. Now, why is that? It's because
+[12:59] links work and they work very well. good
+[13:02] links like doing things the right way
+[13:04] works well but also doing things in a
+[13:06] sketchy way also works as well and
+[13:09] that's why they have this entire section
+[13:12] basically saying that this stuff works
+[13:14] so you shouldn't do it okay and now it's
+[13:17] very dangerous right this is like very
+[13:19] dangerous stuff you I would not
+[13:20] recommend it personally but we cannot
+[13:22] deny that it's effectiveness at least in
+[13:23] the short term it certainly can work
+[13:26] just not my style okay so couple of
+[13:29] things is like whenever whenever these
+[13:30] spam updates come and maybe you see a
+[13:32] little decrease in traffic or rankings,
+[13:34] just go and look at your link profile.
+[13:36] Dig in. Start looking for sketchy links.
+[13:39] Start looking for links that are
+[13:41] irrelevant. Okay, so there's a couple
+[13:42] kind of key things you can look at as
+[13:44] far as the characteristics of a quality
+[13:46] backlink. Okay, number one is relevance.
+[13:49] Going back to top content relevance, we
+[13:51] know that's really important, but so is
+[13:53] the relevance of your link profile. And
+[13:55] relevance can be broken down in kind of
+[13:57] two different buckets. So if you're on
+[13:59] the local level, localized relevance is
+[14:01] really important. So it is actually
+[14:04] beneficial. If you're a personal injury
+[14:06] lawyer and you get a link because you
+[14:08] donated to the local softball league,
+[14:11] that is actually a good link. So this is
+[14:13] one of those weird situations where like
+[14:15] you don't need subject matter relevance.
+[14:18] You can actually just have localized
+[14:19] relevance and it can still be effective.
+[14:21] Now, why is that? Most people say that
+[14:23] softball league website only has a DR of
+[14:25] 10 or whatever. This is why you don't
+[14:27] want to focus on thirdparty metrics
+[14:28] because that is not how you should
+[14:30] assess the quality of a link. You should
+[14:33] assess the quality of a link based on
+[14:35] the links that it has. So a lot of the
+[14:38] times when you look at a softball league
+[14:40] or a local theater on the surface it may
+[14:43] look weak quote unquote but when you dig
+[14:46] and you look at that link profile a lot
+[14:47] of the times you'll find it has links
+[14:49] from the local government. It's got
+[14:50] links from the local news. It's got
+[14:52] links from like really trusted powerful
+[14:54] entities. So that is what you want to be
+[14:56] focused on is looking at the quality of
+[14:58] the link profile, not just looking at,
+[15:01] hey, does it have a good third-party
+[15:02] metric on the surface. Now, third-party
+[15:04] metrics are good for initial kind of
+[15:06] filtering, but when you've got to dig
+[15:09] in, you don't make that your core reason
+[15:11] why you don't go after a link
+[15:12] opportunity because you're probably
+[15:13] missing out on some good ones. Okay? So,
+[15:15] that's on the local level. Then also on
+[15:18] the niche level, so for example, we have
+[15:20] a software company and it's an SEO
+[15:22] software company. So us getting links
+[15:25] from other SEObased websites is a good
+[15:28] thing. Okay. So you just do that. You
+[15:30] focus on relevant opportunities. That's
+[15:33] going to take care of a lot for you.
+[15:34] Okay. Aside from that, I already
+[15:37] mentioned the importance of backlink
+[15:39] relevance. So what we're talking about
+[15:40] here is more about the topical relevance
+[15:43] of that entity, but also here is the
+[15:45] relevance of that entity's link profile.
+[15:48] And then backlink quality. Okay,
+[15:50] backlink quality in my opinion is it's
+[15:53] from a trusted website. It's from a
+[15:55] well-known entity and generally it's
+[15:58] relevant. That's what I would consider
+[16:00] backlink quality and that's pretty easy
+[16:02] to assess, right? If you see junk in
+[16:04] your link profile, it's pretty obvious
+[16:05] usually. And then the last piece here is
+[16:07] backlink placement. So, is that link in
+[16:10] a sidebar? Is that link in a footer? Or
+[16:11] is it in the actual meat of that
+[16:13] content? Usually the most effective
+[16:16] links are actually in the body of a
+[16:19] content asset and it's using an anchor
+[16:22] text that based on your current anchor
+[16:24] text profile is using an anchor text
+[16:27] that's pretty descriptive but not overly
+[16:29] aggressive. So speaking of anchor text
+[16:32] when we look at this in any update or
+[16:35] any situation where you get hit by an
+[16:37] algorithm go to your anchor text
+[16:39] profile. It's very important. So when
+[16:41] you look at the distribution, you really
+[16:43] want to see the large majority of your
+[16:45] anchor text is branded, right? Branded,
+[16:48] URL, naked, generic. This is you're in
+[16:51] the safe zone over here. You're not
+[16:52] going to run into too many problems as
+[16:54] long as this the large majority. So this
+[16:56] particular website that ranks really
+[16:57] well for anything related to St. Louis
+[16:59] SEO or St. Louis SEO consultant. You can
+[17:02] see very minimal keyword-rich anchor
+[17:04] text like only about 1% maybe we'll call
+[17:06] it 3% give or take for the whole domain.
+[17:09] Okay, this is not just one page, but you
+[17:11] really want to be thinking out for the
+[17:12] entire domain, what is that kind of core
+[17:15] anchor text? You don't want to see your
+[17:17] primary keyword just being slammed over
+[17:19] and over. It creates a very dangerous
+[17:21] environment. So, if you are going to use
+[17:24] keyword-rich anchor text, I like to
+[17:26] treat it as like my backpocket kind of
+[17:28] highest leverage move that I won't
+[17:30] usually use until I really need it. I'll
+[17:32] see how far we can push that page and
+[17:35] let's say it stagnates at like number
+[17:37] two or three and like I just can't get
+[17:39] it to move up even though I keep hitting
+[17:40] it with more good quality links. Then
+[17:43] I'm going to hit it with a really good
+[17:44] link with the really strong anchor text.
+[17:47] Okay? And that usually can be can give
+[17:49] it a nice lift to get it to where it
+[17:50] needs to go. But I would say just
+[17:52] reserve it for the best of the best
+[17:54] links and only reserve it for when you
+[17:56] really need it. Okay, that's really
+[17:58] important. And then the next one here is
+[18:00] about scaled content abuse. In the age
+[18:02] of using generative AI tools, you can
+[18:04] see they mentioned that very
+[18:05] specifically. It's easy to create
+[18:07] content now. So people are just pumping
+[18:09] content out all the time and not adding
+[18:12] anything unique to it. This is a
+[18:14] mistake. It's really easy to make your
+[18:16] content unique. You don't have to make
+[18:17] the entire asset unique. You have to
+[18:20] just add elements of uniqueness in it.
+[18:22] So if you're going to use AI, add some
+[18:25] expert level insights in there. Add a
+[18:26] couple blocks that are human written.
+[18:29] Add some unique data, some firstparty
+[18:31] data. Like add some testimonials. Like
+[18:33] just figure out a way to make it unique
+[18:35] in some way instead of just pumping out
+[18:39] the same stuff that anyone else can do
+[18:41] using any LLM. Parasite SEO is the
+[18:44] process of finding a very strong website
+[18:48] in typically you try to find in your
+[18:49] industry, but it technically doesn't
+[18:50] need to be in your industry. It could
+[18:51] also just be a strong site in general.
+[18:54] and then you build a keyword targeted
+[18:56] asset on that website to rank that asset
+[19:00] because you're going to leverage that
+[19:02] site's authority. Now, there's a reason
+[19:04] why Google puts this here in the spam
+[19:06] policies is because it works. It works
+[19:09] really well. So, there's a good way to
+[19:11] do it and there's a bad way to do it.
+[19:12] Obviously, a lot of people that do
+[19:14] engage in parasite SEO are more in a
+[19:16] kind of a churn and burn strategy, but
+[19:19] you can actually do this in a really
+[19:20] safe and long-term kind of stable way,
+[19:23] which is basically just going and being
+[19:25] a contributor on your most important
+[19:28] websites in any particular vertical. And
+[19:30] then you build keyword driven content
+[19:32] and of course you promote your brand.
+[19:34] Okay, so that's like the that's the
+[19:36] clean way to do it. One thing I would
+[19:38] highly recommend doing as far as like
+[19:39] your overall SEO strategy and kind of
+[19:41] off-site strategy, just build a list of
+[19:44] your top 100 websites in any industry
+[19:46] that you're working in, top 100, and
+[19:49] then work like literally just have a
+[19:50] list and say, "Do we have a link on
+[19:52] these?" Because if you work through that
+[19:54] list and you get 25% of that top 100,
+[19:58] it's almost impossible not to see
+[20:00] performance gains. Now, many different
+[20:01] ways you can find these. You can just
+[20:03] use AI to do the prospect list. But the
+[20:04] point is build that list of 100 and then
+[20:07] focus on trying to get brand placement
+[20:09] there. When it comes to AI, you don't
+[20:11] actually even need to get a link. By the
+[20:13] way, like getting just your brand
+[20:14] mentioned on entities that are used a
+[20:17] lot in retrieval that can do it as far
+[20:20] as influencing the AI answers. We just
+[20:22] are starting to release a lot of lessons
+[20:24] for the local SEO and AI search
+[20:26] playbook. So, there's a bunch of new
+[20:28] lessons in here. We're get get
+[20:29] approaching about 20 new lessons that
+[20:31] have just been put into the platform.
+[20:33] So, if you're interested, I'll have a
+[20:34] link below the video. And once again,
+[20:36] thank you so much for watching.
